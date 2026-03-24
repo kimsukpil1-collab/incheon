@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>인천홈케어 - 견적 문의</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#f7f9fb",
+              "on-secondary": "#ffffff",
+              "secondary-fixed": "#dee0ff",
+              "tertiary-fixed": "#ffdbd0",
+              "primary-container": "#0066ff",
+              "background": "#f7f9fb",
+              "inverse-on-surface": "#eff1f3",
+              "on-background": "#191c1e",
+              "surface-container-high": "#e6e8ea",
+              "on-surface-variant": "#424656",
+              "on-primary-container": "#f8f7ff",
+              "primary-fixed-dim": "#b3c5ff",
+              "on-surface": "#191c1e",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "surface": "#f7f9fb",
+              "outline": "#727687",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#fffbff",
+              "outline-variant": "#c2c6d8",
+              "surface-container-highest": "#e0e3e5",
+              "on-secondary-fixed": "#000f5c",
+              "on-primary-fixed-variant": "#003fa4",
+              "surface-container-lowest": "#ffffff",
+              "secondary-container": "#4b65f7",
+              "surface-dim": "#d8dadc",
+              "on-primary-fixed": "#001849",
+              "inverse-surface": "#2d3133",
+              "secondary-fixed-dim": "#bac3ff",
+              "on-tertiary-fixed-variant": "#832600",
+              "tertiary": "#a33200",
+              "secondary": "#2d4add",
+              "primary-fixed": "#dae1ff",
+              "on-tertiary-container": "#fff6f4",
+              "inverse-primary": "#b3c5ff",
+              "surface-variant": "#e0e3e5",
+              "surface-container": "#eceef0",
+              "on-secondary-fixed-variant": "#052fc8",
+              "error-container": "#ffdad6",
+              "primary": "#0050cb",
+              "on-tertiary-fixed": "#390c00",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb59d",
+              "tertiary-container": "#cc4204",
+              "surface-tint": "#0054d6",
+              "surface-container-low": "#f2f4f6",
+              "error": "#ba1a1a"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .step-active { background-color: #0050cb; color: #ffffff; }
+        .step-inactive { background-color: #e0e3e5; color: #424656; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(0,80,203,0.04)]">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="md:hidden" id="menu-toggle" onclick="toggleMenu()">
+<span class="material-symbols-outlined text-blue-700">menu</span>
+</button>
+<a class="text-xl font-extrabold text-blue-700 tracking-tighter" href="index.html">인천홈케어</a>
+</div>
+<nav class="hidden md:flex gap-6 items-center">
+<a class="text-slate-600 hover:text-blue-600 transition-colors font-medium" href="index.html">홈</a>
+<a class="text-slate-600 hover:text-blue-600 transition-colors font-medium" href="services.html">서비스 안내</a>
+<a class="text-slate-600 hover:text-blue-600 transition-colors font-medium" href="pricing.html">가격 안내</a>
+<a class="text-slate-600 hover:text-blue-600 transition-colors font-medium" href="portfolio.html">시공 사례</a>
+<a class="text-slate-600 hover:text-blue-600 transition-colors font-medium" href="reviews.html">고객 후기</a>
+<a class="text-slate-600 hover:text-blue-600 transition-colors font-medium" href="process.html">세척 과정</a>
+<a class="text-slate-600 hover:text-blue-600 transition-colors font-medium" href="technology.html">기술 소개</a>
+<a class="text-slate-600 hover:text-blue-600 transition-colors font-medium" href="ceiling-ac.html">천정형 에어컨</a>
+<a href="tel:010-7928-8645" style="display:flex;align-items:center;gap:6px;background:#0050cb;color:#fff;padding:8px 16px;border-radius:9999px;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap;">📞 010-7928-8645</a></nav>
+<a class="hidden md:flex items-center gap-2 bg-blue-700 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-blue-800 transition-colors" href="booking.html">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+   예약하기
+  </a>
+</div>
+<!-- 모바일 드롭다운 메뉴 -->
+<div class="hidden md:hidden absolute top-full left-0 w-full bg-white/95 backdrop-blur-xl shadow-lg border-t border-blue-50 max-h-[80vh] overflow-y-auto" id="mobile-menu">
+<div class="grid grid-cols-2 gap-1 p-4">
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="index.html">홈</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="services.html">서비스 안내</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="pricing.html">가격 안내</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="portfolio.html">시공 사례</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="reviews.html">고객 후기</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="process.html">세척 과정</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="technology.html">기술 소개</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="ceiling-ac.html">천정형 에어컨</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="disassembly.html">분해 세척</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="medical.html">메디컬</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="public.html">공공시설</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="events.html">이벤트</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="tips.html">관리 팁</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="faq.html">FAQ</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="booking.html">예약하기</a>
+<a class="block px-4 py-2 text-sm text-blue-700 font-bold hover:bg-blue-50 rounded-lg transition-colors" href="quote.html">견적 문의</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="contact.html">고객센터</a>
+<a class="block px-4 py-2 text-sm text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" href="about.html">회사 소개</a>
+</div>
+<div class="p-4 border-t border-blue-50">
+<a class="flex items-center justify-center gap-2 w-full bg-blue-700 text-white py-3 rounded-xl font-bold text-sm" href="booking.html">
+<span class="material-symbols-outlined text-sm">calendar_month</span>예약하기
+   </a>
+</div>
+</div>
+</header>
+<script>
+function toggleMenu(){
+  const m=document.getElementById('mobile-menu');
+  m.classList.toggle('hidden');
+}
+document.addEventListener('click',function(e){
+  const menu=document.getElementById('mobile-menu');
+  const toggle=document.getElementById('menu-toggle');
+  if(toggle&&!toggle.contains(e.target)&&menu&&!menu.contains(e.target)){
+    menu.classList.add('hidden');
+  }
+});
+</script>
+<main class="pt-24 pb-32 px-6 max-w-4xl mx-auto">
+<!-- Hero Section / Stepper Header -->
+<section class="mb-12 text-center md:text-left">
+<span class="text-primary font-bold tracking-widest text-xs uppercase mb-2 block">Quick &amp; Precise</span>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight text-on-surface mb-4">상세 견적 신청</h2>
+<p class="text-on-surface-variant max-w-2xl leading-relaxed">
+                정확한 견적을 위해 케어가 필요한 기기 정보를 입력해 주세요.<br/>
+                전문 상담사가 내용을 확인 후 24시간 이내에 연락드립니다.
+            </p>
+</section>
+<!-- Multi-step Form Container -->
+<div class="space-y-12">
+<!-- Step 1: Device Selection -->
+<div class="bg-surface-container-lowest rounded-full p-8 shadow-[0_4px_24px_0_rgba(0,0,0,0.03)] overflow-hidden relative border-l-4 border-primary">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-10 h-10 rounded-full flex items-center justify-center font-bold step-active">1</div>
+<h3 class="text-2xl font-headline font-bold">에어컨 종류 및 수량 선택</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Wall Mount -->
+<div class="p-6 rounded-xl bg-surface-container-low hover:bg-surface-container-highest transition-all duration-300 group cursor-pointer">
+<div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="ac_unit">ac_unit</span>
+</div>
+<h4 class="font-bold text-lg mb-1">벽걸이형</h4>
+<p class="text-xs text-on-surface-variant mb-4">가정용/원룸 기본형</p>
+<div class="flex items-center justify-between bg-white px-3 py-2 rounded-lg">
+<button class="text-primary hover:bg-primary/5 p-1 rounded"><span class="material-symbols-outlined" data-icon="remove">remove</span></button>
+<span class="font-bold">0</span>
+<button class="text-primary hover:bg-primary/5 p-1 rounded"><span class="material-symbols-outlined" data-icon="add">add</span></button>
+</div>
+</div>
+<!-- Stand -->
+<div class="p-6 rounded-xl bg-surface-container-low hover:bg-surface-container-highest transition-all duration-300 group cursor-pointer">
+<div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="vertical_shades">vertical_shades</span>
+</div>
+<h4 class="font-bold text-lg mb-1">스탠드형</h4>
+<p class="text-xs text-on-surface-variant mb-4">거실용/대형 에어컨</p>
+<div class="flex items-center justify-between bg-white px-3 py-2 rounded-lg">
+<button class="text-primary hover:bg-primary/5 p-1 rounded"><span class="material-symbols-outlined" data-icon="remove">remove</span></button>
+<span class="font-bold">1</span>
+<button class="text-primary hover:bg-primary/5 p-1 rounded"><span class="material-symbols-outlined" data-icon="add">add</span></button>
+</div>
+</div>
+<!-- Ceiling -->
+<div class="p-6 rounded-xl bg-surface-container-low hover:bg-surface-container-highest transition-all duration-300 group cursor-pointer">
+<div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="widgets">widgets</span>
+</div>
+<h4 class="font-bold text-lg mb-1">천장형 (시스템)</h4>
+<p class="text-xs text-on-surface-variant mb-4">1way / 4way 시스템</p>
+<div class="flex items-center justify-between bg-white px-3 py-2 rounded-lg">
+<button class="text-primary hover:bg-primary/5 p-1 rounded"><span class="material-symbols-outlined" data-icon="remove">remove</span></button>
+<span class="font-bold">0</span>
+<button class="text-primary hover:bg-primary/5 p-1 rounded"><span class="material-symbols-outlined" data-icon="add">add</span></button>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 2: Date & Location -->
+<div class="bg-surface-container-lowest rounded-full p-8 shadow-[0_4px_24px_0_rgba(0,0,0,0.03)] overflow-hidden relative border-l-4 border-outline-variant">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-10 h-10 rounded-full flex items-center justify-center font-bold step-inactive">2</div>
+<h3 class="text-2xl font-headline font-bold">희망 일정 및 주소</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-4">
+<label class="block text-sm font-bold text-on-surface-variant">방문 희망일</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 rounded-t-lg transition-colors" type="date"/>
+<span class="absolute right-4 top-3 text-outline material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+</div>
+<div class="flex flex-wrap gap-2 mt-2">
+<button class="px-4 py-1.5 rounded-full text-xs font-medium border border-outline-variant hover:border-primary hover:text-primary transition-all">평일 오전</button>
+<button class="px-4 py-1.5 rounded-full text-xs font-medium border border-outline-variant hover:border-primary hover:text-primary transition-all">평일 오후</button>
+<button class="px-4 py-1.5 rounded-full text-xs font-medium bg-primary text-white border border-primary">주말 협의</button>
+</div>
+</div>
+<div class="space-y-4">
+<label class="block text-sm font-bold text-on-surface-variant">서비스 지역</label>
+<div class="flex gap-2">
+<input class="flex-1 bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 rounded-t-lg transition-colors" placeholder="도로명 주소 검색" type="text"/>
+<button class="bg-surface-container-high px-4 py-2 rounded-lg font-bold text-sm">검색</button>
+</div>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 rounded-t-lg transition-colors" placeholder="상세 주소를 입력하세요" type="text"/>
+</div>
+</div>
+</div>
+<!-- Step 3: Contact Info -->
+<div class="bg-surface-container-lowest rounded-full p-8 shadow-[0_4px_24px_0_rgba(0,0,0,0.03)] overflow-hidden relative border-l-4 border-outline-variant">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-10 h-10 rounded-full flex items-center justify-center font-bold step-inactive">3</div>
+<h3 class="text-2xl font-headline font-bold">연락처 정보</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-4">
+<label class="block text-sm font-bold text-on-surface-variant">성함</label>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 rounded-t-lg transition-colors" placeholder="예: 홍길동" type="text"/>
+</div>
+<div class="space-y-4">
+<label class="block text-sm font-bold text-on-surface-variant">휴대폰 번호</label>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 rounded-t-lg transition-colors" placeholder="010-0000-0000" type="tel"/>
+</div>
+</div>
+<div class="mt-8">
+<label class="block text-sm font-bold text-on-surface-variant mb-4">추가 요청사항 (선택)</label>
+<textarea class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 rounded-t-lg transition-colors resize-none" placeholder="기기 이상 증상이나 특별히 신경 써주셨으면 하는 부분을 적어주세요." rows="3"></textarea>
+</div>
+</div>
+<!-- Submit Action -->
+<div class="pt-8 flex flex-col gap-4">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-on-surface-variant group-hover:text-on-surface">개인정보 수집 및 이용에 동의합니다. <span class="underline ml-2">상세보기</span></span>
+</label>
+<button class="w-full py-5 rounded-xl bg-gradient-to-r from-primary to-primary-container text-white font-headline font-extrabold text-xl shadow-lg shadow-blue-500/20 active:scale-95 transition-all" onclick="sendOrder_quote()" type="button">
+                    무료 견적 신청하기
+                </button>
+<p class="text-center text-xs text-outline italic">평일 업무시간 내 신청 시 1시간 이내 해피콜이 진행됩니다.</p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-950 w-full pt-20 pb-40 px-6 border-t border-slate-200 dark:border-slate-800">
+<!-- 전화번호 섹션 -->
+<div style="background:#0050cb;padding:20px;text-align:center;">
+<p style="color:#fff;font-size:13px;margin-bottom:6px;opacity:0.8;">📞 예약 및 문의 전화</p>
+<a href="tel:010-7928-8645" style="color:#fff;font-size:28px;font-weight:900;text-decoration:none;letter-spacing:2px;">010-7928-8645</a>
+<p style="color:#fff;font-size:12px;margin-top:6px;opacity:0.7;">평일 09:00 ~ 18:00 · 주말 및 공휴일 10:00 ~ 17:00</p>
+</div>
+<div class="flex flex-col items-center text-center space-y-4 max-w-7xl mx-auto">
+<h4 class="text-lg font-black text-slate-800 dark:text-slate-200">인천홈케어</h4>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-xs text-slate-400 hover:text-blue-500 transition-colors duration-200" href="terms.html">이용약관</a>
+<a class="text-xs underline text-blue-600 font-manrope" href="privacy.html">개인정보처리방침</a>
+<a class="text-xs text-slate-400 hover:text-blue-500 transition-colors duration-200" href="contact.html">사업자정보확인</a>
+<a class="text-xs text-slate-400 hover:text-blue-500 transition-colors duration-200" href="contact.html">고객센터</a>
+</div>
+<p class="text-xs text-slate-500 font-manrope mt-6">© 2024 인천홈케어. All Rights Reserved.</p>
+<p class="text-[10px] text-slate-400 max-w-md">사업자등록번호: 000-00-00000 | 대표: 김석필 | 주소: 인천광역시 남동구 인주대로 000 | 고객센터: 010-7928-8645</p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-safe pt-2 bg-white/80 backdrop-blur-2xl shadow-[0_-4px_24px_0_rgba(0,0,0,0.05)] md:hidden z-50 rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-slate-400 px-3 py-1" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium font-manrope">홈</span>
+</a><a class="flex flex-col items-center justify-center text-slate-400 px-3 py-1" href="services.html">
+<span class="material-symbols-outlined">air_purifier_gen</span>
+<span class="text-[10px] font-medium font-manrope">서비스</span>
+</a><a class="flex flex-col items-center justify-center text-slate-400 px-3 py-1" href="pricing.html">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[10px] font-medium font-manrope">가격안내</span>
+</a><a class="flex flex-col items-center justify-center text-slate-400 px-3 py-1" href="reviews.html">
+<span class="material-symbols-outlined">rate_review</span>
+<span class="text-[10px] font-medium font-manrope">후기</span>
+</a><a class="flex flex-col items-center justify-center text-slate-400 px-3 py-1" href="booking.html">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-[10px] font-medium font-manrope">예약</span>
+</a>
+</nav>
+<!-- 플로팅 전화 버튼 -->
+<a href="tel:010-7928-8645" id="float-call-btn" onmouseout="this.style.transform='scale(1)'" onmouseover="this.style.transform='scale(1.1)'" style="position:fixed;bottom:90px;right:20px;z-index:9999;
+          width:56px;height:56px;border-radius:9999px;
+          background:linear-gradient(135deg,#0050cb,#0066ff);
+          display:flex;align-items:center;justify-content:center;
+          box-shadow:0 4px 20px rgba(0,80,203,0.45);
+          text-decoration:none;transition:transform 0.2s;">
+<span class="material-symbols-outlined" style="color:#fff;font-size:26px;">call</span>
+</a>
+<!-- 플로팅 전화번호 라벨 -->
+<a href="tel:010-7928-8645" style="position:fixed;bottom:152px;right:12px;z-index:9999;
+          background:#0050cb;color:#fff;font-size:11px;font-weight:700;
+          padding:4px 10px;border-radius:9999px;text-decoration:none;
+          box-shadow:0 2px 10px rgba(0,80,203,0.3);white-space:nowrap;">
+  010-7928-8645
+</a>
+<script>
+async function sendTelegram(data) {
+  const text = `📞 인천홈케어 새 문의\n\n`
+    + `이름: ${data.name||'-'}\n`
+    + `연락처: ${data.phone||'-'}\n`
+    + `서비스: ${data.service||'-'}\n`
+    + `내용: ${data.memo||'-'}\n`
+    + `페이지: ${window.location.pathname}`;
+  try {
+    await fetch('https://script.google.com/macros/s/AKfycbxJPGBFT1RUlSu0UD00NSAgxWgEfw76vp2iZ86UcKM454WQt9AEakeIwXr3bTOiPqY5/exec', {
+      method:'POST', mode:'no-cors',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({ chat_id:'7299827824', text })
+    });
+  } catch(e) { console.log('전송 오류', e); }
+}
+
+// 예약/견적/상담 버튼 자동 감지
+document.addEventListener('DOMContentLoaded', function() {
+  const keywords = ['예약','견적','문의','상담','신청','booking','quote','contact'];
+  document.querySelectorAll('button, a, input[type=submit]').forEach(el => {
+    const txt = (el.textContent||el.value||'').trim();
+    if (keywords.some(k => txt.includes(k))) {
+      el.addEventListener('click', function(e) {
+        // 폼이 있으면 폼 데이터 수집
+        const form = el.closest('form');
+        let data = {service: txt, page: document.title};
+        if (form) {
+          const nameEl  = form.querySelector('[name=name],[placeholder*=이름],[placeholder*=성함]');
+          const phoneEl = form.querySelector('[name=phone],[placeholder*=전화],[placeholder*=연락처],[placeholder*=번호]');
+          const memoEl  = form.querySelector('[name=memo],[name=message],[placeholder*=내용],[placeholder*=문의]');
+          if (nameEl)  data.name  = nameEl.value;
+          if (phoneEl) data.phone = phoneEl.value;
+          if (memoEl)  data.memo  = memoEl.value;
+        }
+        sendTelegram(data);
+      });
+    }
+  });
+});
+</script>
+<script id="telegram-integration">
+(function() {
+  window.sendOrder_quote = async function() {
+    var name  = document.querySelector('[placeholder='예: 홍길동']');
+    var phone = document.querySelector('[placeholder='010-0000-0000']');
+    var svc   = {{value:''}};
+
+    var nameVal  = name  ? (name.value  || '').trim() : '-';
+    var phoneVal = phone ? (phone.value || '').trim() : '-';
+    var svcVal   = svc   ? (svc.value   || '').trim() : '-';
+
+    if (!phoneVal || phoneVal === '-') {
+      alert('연락처를 입력해주세요.');
+      return;
+    }
+
+    var now = new Date();
+    var dateStr = String(now.getMonth()+1).padStart(2,'0') + '/' + String(now.getDate()).padStart(2,'0');
+    var count = parseInt(localStorage.getItem('ichc_견적문의_count') || '0');
+    var lastDate = localStorage.getItem('ichc_견적문의_date');
+    count = (lastDate !== dateStr) ? 1 : count + 1;
+    localStorage.setItem('ichc_견적문의_date', dateStr);
+    localStorage.setItem('ichc_견적문의_count', String(count));
+
+    var text = '🏠 [인천홈케어_견적문의_' + dateStr + '_' + count + ']\n\n'
+             + '👤 이름: ' + nameVal + '\n'
+             + '📞 연락처: ' + phoneVal + '\n'
+             + '📅 내용: ' + svcVal;
+
+    // 성공 메시지 표시
+    var overlay = document.getElementById('success-overlay');
+    if (overlay) { overlay.style.display = 'flex'; }
+    else {
+      var div = document.createElement('div');
+      div.style.cssText = 'position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:#0050cb;color:#fff;padding:30px 40px;border-radius:16px;font-size:18px;font-weight:700;z-index:9999;text-align:center;';
+      div.innerHTML = '✅ 접수되었습니다!<br><span style="font-size:14px;opacity:0.9">담당자가 곧 연락드립니다</span>';
+      document.body.appendChild(div);
+      setTimeout(function(){ div.remove(); }, 3500);
+    }
+
+    try {
+      await fetch('https://script.google.com/macros/s/AKfycbxJPGBFT1RUlSu0UD00NSAgxWgEfw76vp2iZ86UcKM454WQt9AEakeIwXr3bTOiPqY5/exec', {
+        method: 'POST', mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ chat_id: '7299827824', text: text })
+      });
+    } catch(e) { console.error(e); }
+
+    setTimeout(function() {
+      if (overlay) overlay.style.display = 'none';
+    }, 3500);
+  };
+})();
+</script></body></html>
